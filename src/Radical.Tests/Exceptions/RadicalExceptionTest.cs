@@ -1,5 +1,4 @@
 ﻿using MessagePack;
-using MessagePack.Resolvers;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using System;
 using System.IO;
