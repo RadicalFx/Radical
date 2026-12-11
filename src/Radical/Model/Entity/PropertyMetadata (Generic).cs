@@ -108,7 +108,9 @@ namespace Radical.Model
         Action<PropertyValueChangedArgs<T>> propertyChangedHandler;
 
         /// <summary>
-        /// Registers a callback invoked whenever the property value changes.
+        /// Registers a callback invoked whenever the property value changes. Calling this method
+        /// again replaces the previously registered callback. To run multiple handlers, call them
+        /// from a single callback.
         /// </summary>
         /// <param name="propertyChangedHandler">The callback to invoke on change.</param>
         /// <returns>This instance for fluent chaining.</returns>
